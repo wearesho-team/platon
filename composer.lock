@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "396b4c534353177a310cf860c051e8e5",
+    "content-hash": "de365d5c82497f1d37af6332959384e6",
     "packages": [
         {
             "name": "carbonphp/carbon-doctrine-types",
@@ -456,26 +456,26 @@
             "time": "2026-10-25T17:33:02+00:00"
         },
         {
-            "name": "horat1us/luhn-algorithm",
-            "version": "6.1.0",
+            "name": "nekman/luhn-algorithm",
+            "version": "5.0.2",
             "source": {
                 "type": "git",
-                "url": "https://github.com/Horat1us/luhn-algorithm.git",
-                "reference": "919cbacfc7bc48c39e340971ebff944641b422a8"
+                "url": "https://github.com/Ekman/luhn-algorithm.git",
+                "reference": "5cfc40354c768abba913874c9eedf8c98eed86bf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Horat1us/luhn-algorithm/zipball/919cbacfc7bc48c39e340971ebff944641b422a8",
-                "reference": "919cbacfc7bc48c39e340971ebff944641b422a8",
+                "url": "https://api.github.com/repos/Ekman/luhn-algorithm/zipball/5cfc40354c768abba913874c9eedf8c98eed86bf",
+                "reference": "5cfc40354c768abba913874c9eedf8c98eed86bf",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.4"
+                "php": "^7.4||^8.0"
             },
             "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.75",
+                "friendsofphp/php-cs-fixer": "^2.15",
                 "php-coveralls/php-coveralls": "^2.1",
-                "phpunit/phpunit": "^13.4"
+                "phpunit/phpunit": "^9.0"
             },
             "type": "library",
             "autoload": {
@@ -508,7 +508,8 @@
                 "issues": "https://github.com/Ekman/Luhn-Algorithm/issues",
                 "source": "https://github.com/Ekman/Luhn-Algorithm"
             },
-            "time": "2026-10-25T19:27:50+00:00"
+            "time": "2025-06-16T07:53:28+00:00",
+            "published-time": "2025-06-16T07:54:46+00:00"
         },
         {
             "name": "nesbot/carbon",

@@ -1,5 +1,9 @@
 # Platon Integration Changelog
 
+## 3.5.2
+- Depend on upstream [nekman/luhn-algorithm](https://github.com/Ekman/luhn-algorithm) `^5.0.2` instead of the archived
+horat1us/luhn-algorithm fork (upstream includes the PHP 8.4 fix)
+
 ## 3.5.1
 - Fix [Notification\ConfigProvider](./src/Notification/ConfigProvider.php) rejecting card callbacks signed with email
 as documented by Platon: `md5(strtoupper(strrev(email) . pass . order . strrev(first6 . last4)))`
